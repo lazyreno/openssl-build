@@ -68,3 +68,6 @@ vcpkg_installed/
 Testing/
 .cache/
 __pycache__/
+
+# Local AI regression tests
+/tests/
